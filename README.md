@@ -4,6 +4,10 @@ A lightweight Java utility that creates a project folder, adds custom subfolders
 
 Folder Flow includes both a command-line workflow and a Swing desktop interface. It was built to remove repetitive setup work from small web and software projects.
 
+## Portfolio context
+
+This project demonstrates practical workflow automation: turning repetitive project-directory setup into a reusable desktop or command-line tool. It is a learning project, not a production service.
+
 ## Features
 
 - Creates a named project directory.
